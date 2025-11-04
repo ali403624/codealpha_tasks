@@ -232,6 +232,4 @@ LSTM_model.save(model_file_name)
 
 ## Streamlit User-Friendly Version
 I have also developed a Streamlit one-click version of the Speech Emotion Recognition model, making it incredibly user-friendly. With this version, users can effortlessly recognize emotions in a speech by simply clicking a single button to upload an audio.
-To explore the Streamlit version, click this button below:
 
-[Speech Emotion Recognition](https://speech-emotion-recognition.streamlit.app/)
