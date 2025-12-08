@@ -1,8 +1,11 @@
 tensorflow==2.20.0
-keras==2.20.0
 numpy
-streamlit
+scipy
 librosa
 scikit-learn
+streamlit
+pandas
+matplotlib
+
 
 
