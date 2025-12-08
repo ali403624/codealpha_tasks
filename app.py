@@ -7,7 +7,7 @@ import librosa  # Importing the librosa library for audio processing
 @st.cache_resource
 def load_LSTM_model():
     '''Load the pre-trained LSTM model from a specific file.'''
-    return load_model(r"D:\Speech-Emotion-Recognition Deep Learning Project\LSTM_model Saved___Loss_0.043416813015937805___Accuracy_0.9861111044883728.h5")
+    return load_model("LSTM_model Saved___Loss_0.043416813015937805___Accuracy_0.9861111044883728.h5")
 
 def extract_mfcc(wav_file_name):
     '''This function retrieves the mean of MFCC features from an input WAV file located 
