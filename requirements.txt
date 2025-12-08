@@ -1,11 +1,11 @@
-tensorflow==2.20.0
+tensorflow==2.11.0
 numpy
 scipy
 librosa
 scikit-learn
-streamlit
 pandas
 matplotlib
+streamlit
 
 
 
